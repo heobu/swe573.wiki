@@ -19,13 +19,16 @@ This data can be retrieved via an HTTP GET request such as:
 
 https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Berlin&props=descriptions&languages=en&format=json
 
+### In detail:
+
 URL: http://www.wikidata.org/w/api.php
+
 Tokens:
 * action=wbgetentities _Retrieve data from the repository._
 * sites=enwiki _Data source. Example: "enwiki" for English Wikipedia._
 * titles=Berlin _Page title for the data source. Example: "Berlin"_
 * props=descriptions
-* languages=en Results language.
-* format=json indicates JSON output, Output format. Example: "json"
+* languages=en _Results language._
+* format=json _Output format. Example: "json"_
 
 [Source](https://www.mediawiki.org/wiki/Wikibase/API)
