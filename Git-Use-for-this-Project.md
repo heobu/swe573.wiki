@@ -3,11 +3,13 @@
 3. Make your changes to the repository.
 4. Add, commit and push your changes.
 
+```
 git add [files]
 
 git commit -m "[Commit message including the issue name.]"
 
 git push -u origin [branch name]
+```
 
 5. Create a pull request.
 
