@@ -22,3 +22,9 @@ git push -u origin [branch name]
 Add related viewers and labels.
 
 Add the related issue to the pull request.
+
+Notes:
+
+Do not push directly to master or dev branches.
+
+Create pull requesst to dev branch.
