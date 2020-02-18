@@ -1,6 +1,6 @@
 Welcome to the swe573 wiki!
 
-### Newcomers
+### Newcomers!
 
 Take a look at how we use Git [here](https://github.com/heobu/swe573/wiki/Git-Use-for-this-Project) in this project.
 
@@ -8,6 +8,6 @@ Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/E
 
 ### Research Documentation
 
-[Git](https://github.com/heobu/swe573/wiki/Git-Introduction)
+* [Git](https://github.com/heobu/swe573/wiki/Git-Introduction)
 
-[Wikidata](https://github.com/heobu/swe573/wiki/Wikidata)
+* [Wikidata](https://github.com/heobu/swe573/wiki/Wikidata)
