@@ -1,5 +1,11 @@
-1. Clone the repository: git clone https://github.com/heobu/swe573.wiki.git
-2. Create a new branch to work on: git checkout -b [branch name]
+1. Clone the repository:
+```
+git clone https://github.com/heobu/swe573.wiki.git
+```
+2. Create a new branch to work on:
+```
+git checkout -b [branch name]
+```
 3. Make your changes to the repository.
 4. Add, commit and push your changes.
 
