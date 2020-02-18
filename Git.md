@@ -18,7 +18,7 @@ Git a version control system. A Git repository consists of objects and reference
 
 * Checkout a specific branch of the repository: git checkout [branch name]
 
-* Merge a branch to this branch: git merge [the other branch name (to be merged here)]
+* Merge a branch to this branch: git merge [the other branch name to be merged to this branch)]
 
 * Rebase this branch onto another branch: git rebase [the other branch name] 
 
@@ -27,3 +27,5 @@ Git a version control system. A Git repository consists of objects and reference
 2. git pull --rebase
 3. git checkout [the new branch]
 4. git rebase [the old branch]
+
+A cheatsheet can be found [here](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet).
