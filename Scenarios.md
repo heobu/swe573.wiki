@@ -1,0 +1,53 @@
+## Scenario 1
+**Actor:** Emine works at an engineering company in a compound. She has an hour lunch break everyday. There are a number of options around her workplace for a lunch. She likes to frequent one of the nearby restaurants but lately she realized perhaps she has not been eating a particularly balanced diet. She would like to keep track of her daily nutrient intake and possibly consider switching to a different restaurant. To that end, she is a user of this web application.
+
+**Pre-conditions:**
+* The user has already logged in to the system.
+* The meals are already in the system.
+
+**Actions:**
+* The user clicks on the search box.
+* The user types a meal to the search box.
+* The user clicks on search.
+* The user chooses the relevant meal option from the list of search results.
+* The user adds it to their daily meal plan by clicking on a button.
+
+**Post-conditions:**
+* The meal will be added to the user's daily mail plan.
+* The daily meal plan will be visible to the user under their profile page.
+
+## Scenario 2
+**Actor:** HealthFood is a restaurant within the same compound that Emine works at. They cook healthy food and would like to attract health-conscious patrons who care about their nutrient intake. To that end, they use this application and would like to update today's menu.
+
+**Pre-conditions:**
+* The user has already logged in to the system.
+* The meals are already created in the system.
+
+**Actions:**
+* The user clicks on the search box.
+* The user types a meal to the search box.
+* The user clicks on search.
+* The user chooses the relevant meal option from the list of search results.
+* The user adds it to their daily menu by clicking on a button.
+
+**Post-conditions:**
+* The meal will be added to the company's menu for the day.
+* The menu will be visible to all users under the company profile.
+
+## Scenario 2
+**Actor:** Emine heard that a restaurant called HealthFood publishes their menu via the application. She wants to see their menu for the day and what kind of nutritional value their menu has. Depending on her findings, she may choose to have her lunch at this restaurant.
+
+**Pre-conditions:**
+* The user has already logged in to the system.
+* Today's menu for the restaurant has already been created by the company.
+
+**Actions:**
+* The user clicks on the search box.
+* The user types the restaurant name to the search box.
+* The user clicks on search.
+* The user chooses the relevant restaurant option from the list of search results to view the most recent menu for the company published on their page.
+
+**Post-conditions:**
+* The user can see the menu for the day at the company page.
+* A summary of the nutritional content of the whole menu will be visible underneath the menu.
+
