@@ -6,3 +6,4 @@
 | [Determine a GIT Strategy](https://github.com/heobu/swe573/issues/4)  | 2h  | -  |
 | [Effort Tracking](https://github.com/heobu/swe573/issues/6)  | 30m  | 15m+  |
 | [Requirements Elicitation and Documentation](https://github.com/heobu/swe573/issues/7) | 6h | 3h+ |
+| [Create Scenarios](https://github.com/heobu/swe573/issues/8) | 4h | - |
