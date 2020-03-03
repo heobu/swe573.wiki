@@ -1,5 +1,5 @@
 ## Scenario 1
-**Actor:** Emine works at an engineering company in a compound. She has an hour lunch break everyday. There are a number of options around her workplace for a lunch. She likes to frequent one of the nearby restaurants but lately she realized perhaps she has not been eating a particularly balanced diet. She would like to keep track of her daily nutrient intake and possibly consider switching to a different restaurant. To that end, she is a user of this web application.
+**Actor:** Emine works at an engineering company in a compound. She has an hour lunch break everyday. There are a number of options around her workplace for a lunch. She likes to frequent one of the nearby restaurants but lately she realized perhaps she has not been eating a particularly balanced diet. She would like to keep track of her daily nutrient intake and possibly consider switching to a different restaurant in future. To that end, she is a user of this web application, and would like to follow what she eats for a while by adding her lunch meal as part of her daily intake.
 
 **Pre-conditions:**
 * The user has already logged in to the system.
