@@ -6,10 +6,12 @@ Take a look at how we use Git [here](https://github.com/heobu/swe573/wiki/Git-Us
 
 Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/Effort-Tracking).
 
-### [Requirements](https://github.com/heobu/swe573/wiki/Requirements) _-draft_
+### [Requirements](https://github.com/heobu/swe573/wiki/Requirements) _-in progress_
 
 ### Research Documentation
 
 * [Git](https://github.com/heobu/swe573/wiki/Git-Introduction)
 
 * [Wikidata](https://github.com/heobu/swe573/wiki/Wikidata)
+
+### [Scenarios](https://github.com/heobu/swe573/wiki/Scenarios)
