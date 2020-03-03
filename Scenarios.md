@@ -48,5 +48,5 @@
 
 **Post-conditions:**
 * The user can see the menu for the day at the company page.
-* A summary of the nutritional content of the whole menu will be visible underneath the menu.
+* The user can click on each meal in the menu to see their nutritional content.
 
