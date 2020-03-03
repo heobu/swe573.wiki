@@ -27,8 +27,7 @@
 * The user clicks on the search box.
 * The user types a meal to the search box.
 * The user clicks on search.
-* The user chooses the relevant meal option from the list of search results.
-* The user adds it to their daily menu by clicking on a button.
+* The user chooses the relevant meal option from the list of search results and adds it to their daily menu by clicking on a button.
 
 **Post-conditions:**
 * The meal will be added to the company's menu for the day.
