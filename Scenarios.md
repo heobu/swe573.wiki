@@ -33,7 +33,7 @@
 * The meal will be added to the company's menu for the day.
 * The menu will be visible to all users under the company profile.
 
-## Scenario 2
+## Scenario 3
 **Actor:** Emine heard that a restaurant called HealthFood publishes their menu via the application. She wants to see their menu for the day and what kind of nutritional value their menu has. Depending on her findings, she may choose to have her lunch at this restaurant.
 
 **Pre-conditions:**
