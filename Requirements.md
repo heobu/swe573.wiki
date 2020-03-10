@@ -1,82 +1,147 @@
 # Software Requirements Documentation
 ## Glossary
-**Guest user:** An unregistered user of the system.
+**User:** A guest or a member.
 
-**User:** A consumer user or a provider user of the system. They are either consumer users or provider users.
+**Guest:** An unregistered user of the system.
 
-**Consumer user:** A consumer registered to the system.
+**Member:** A consumer user or a provider user registered to the system.
 
-**Provider user:** A food provider registered to the system.
+**Consumer:** A currently logged in user who had registered to the system as a consumer.
+
+**Provider:** A currently logged in user who had registered to the system as a food provider.
 
 **Food item:** Raw food, packaged food, cooked meal, ready foods.
 
-**Ingredients:** Nutritients of a food item.
+**Ingredients:** All edible substances used in the making of a food item.
 
 **Recipe:** A list of ingredients alongside their ratios, and a guide to prepare a meal.
 
 **Menu:** A list of food items.
 
+**Nutritional information:** Information listing all the nutrition facts such as the macronutrients and micronutrients with their amount and ratio, with the calories contained in a food item.
+
+**Macronutrients:** Carbohydrates, fats, and proteins.
+
+**Micronutrients:** Minerals, vitamins, and water.
+
+**Nutritional intake:** Amount of calories, macronutrients and micronutrients consumed with a food item.
+
 ## Functional Requirements
-### Register/Login/Logout Requirements
 
-1. A guest user shall be able register to the system with an e-mail and a valid password.
+1. Register, Login, and Logout
 
-2. A user shall be able to login with the email and password they had registered.
+    1.1. A guest user shall be able register to the system by choosing their user type (consumer or provider) along with an e-mail, a pseudo-name, and a valid password to become a member.
 
-3. A user shall be able to change their password using their e-mail address and old password.
+    1.2. A member shall be able to login with the email and password they had registered.
 
-4. A user shall be able to change their password via a link to their registered e-mail in case they forget it.
+    1.3. A member shall be able to change their password using their e-mail address and old password.
 
-5. A user shall be able to logout.
+    1.4. A member shall be able to change their password via a link sent to their registered e-mail by the system in case they forget it.
 
-6. A guest user shall not be able to see any content beyond the registration/login page.
+    1.5. A logged-in member shall be able to logout.
 
-### User Requirements
-1. A user (consumer or provider) shall be able to create menus and recipes.
+2. Search
 
-2. A consumer user shall be able to save items including recipes, ready food and ingredients that they are interested in to their private space.
+    2.1. A user shall be able to search ingredients and recipes.
 
-3. A consumer user shall be able to like/dislike food items, recipes and menus.
+    2.1.1. A user shall be able to search ingredients by name.
 
-4. A consumer user shall be able to choose their allergies and dietary restrictions from a list provided to them.
+    2.1.2. A user shall be able to search recipes by name and based on ingredients.
 
-5. A consumer user shall be able to track their nutritional intake by choosing food items, recipes and menus from a list provided to them.
+    2.1.3. A consumer shall receive warnings in the search results based on their allergies and dietary restrictions.
 
-6.	A consumer user shall be able to follow another consumer user or a provider user.
+    2.2. A user shall be able to search locations of providers based on a food item.
 
-7.	A consumer user shall be able to browse ingredients, recipes, menus, food items.
+3. Follow
 
-8. A consumer user shall be able to search and advanced search ingredients and recipes.
+    3.1. A consumer shall be able to follow another consumer or a provider.
 
-9. A user shall be able to communicate with other users through a comments section. A user shall be able to add a comment.
+4. Like and Dislike
 
-10. A consumer user shall have a profile page containing their favourite food, likes and dislikes, allergies and dietary restrictions.
+    4.1. A consumer shall be able to like or dislike food items, recipes or menus.
 
-11. A provider user shall be able to publish daily and monthly menus linked with the nutritional information.
+5. User Profile
+
+    5.1. All members shall have a profile page.
+
+    5.1.1. A provider profile shall contain information about their e-mail address, their recipes, and menus.
+
+    5.1.1. A consumer profile shall contain information about their e-mail address, their recipes, menus, favourite foods, likes, dislikes, allergies and dietary restrictions.
+
+    5.2. A member shall be able to edit the information in their profile.
+
+    5.3. A profile shall have configurable privacy settings.
+
+    5.3.1. A profile shall be set to private as default. In that case, no information aside from recipes and menus shall be visible to other members.
+
+    5.3.2. A member shall be able to set the information in their profile to be public to all members or public to their followers. In that case, their information shall be visible to other members based on their choice.
+
+6. Posts
+
+    6.1. View Recipes and Menus
+
+    6.1.1. A user shall be able to view recipes, menus, and their nutritional information.
+
+    6.2. Create Recipes and Menus
+
+    6.2.2. A member shall be able to create recipes by entering a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image.
+
+    6.2.3. A member shall be able to create menus grouping a number of food items.
+
+    6.3. Tagging Recipes
+
+    6.3.1. A member shall be able to tag their own recipe by entering a user-defined label and a unique ID for the related Wikidata item.
+
+    6.4. Comments
+
+    6.5.1. A member shall be able to make a comment under a recipe.
+
+    6.5.2. A member shall be able to remove their comment.
+
+7. Tracking Nutritional Intake
+
+    7.1. A consumer shall be able to view their daily nutritional intake as food items and their nutritional information based on a calendar date.
+
+    7.2. A consumer shall be able to track their daily nutritional intake by entering food items for a chosen date.
+
+    7.3. A consumer shall be able to edit their daily nutritional intake by changing the food items entered for a chosen date.
 
 ### System Requirements
 
-1. The system shall calculate the nutritional value of a recipe based on its ingredients.
+1. Posts
 
-2. The system shall provide a warning to the user in their query results about their allergies and dietary restrictions. 
+    1.1. The system shall calculate the nutritional information of a recipe based on the type and ratio of the ingredients. This information shall be visible with the recipe.
 
-3. The system shall provide a list to the user for what they have eaten in order to track their nutritional intake.
+    1.2. The system shall calculate the nutritional information of a menu based on the nutritional information of each food item defined in the menu.
 
-4. The system shall provide a contents page for any food item.
+    1.3. The system shall publish the recipes and menus created by members.
 
-5. The system shall require ingredients and their ratios to be specified for recipes, food items for the menus.
+    1.3.1. The system shall make all recipes and menus visible to users by search.
 
-6. The system shall recommend users ingredients, recipes, locations to eat at based on their preferences, restrictions and food social network. 
+    1.3.2. The system shall create links to the recipes and menus created by a user on their profile pages.
 
-7. The system shall provide providers with reports on user feedback associated with their food. 
+2. Tracking Nutritional Intake
 
-8. The system shall provide API for these services.
+    2.1. The system shall calculate the nutritional intake of a user on a specific date by adding up the nutritional value of each food item entered for that date.
 
-## Non-Functional Requirements
-### Availability
+3. Search
 
-1. The system shall be available 99% of the time.
+    3.1. The system shall add warnings for the search results if the user have any allergies or dietary restrictions.
 
-### Supportability
+4. Recommendations
 
-1.	The system web interface shall be supported by Google Chrome Web Browser on computers.
+    4.1. The system shall provide generic recipe recommendations to guests based on the popularity of the recipes in the system, such as the number of likes for the recipe.
+
+    4.2. The system shall provide member-specific recipe recommendations to members based on their allergies, dietary restrictions, the members they follow, their likes and dislikes.
+
+5. Report
+
+    5.1. The system shall provide a report to members. This report shall contain information about the number of likes and dislikes for their recipes and menus, alongside information about the number of followers they have.
+
+6. API Service
+
+    6.1. The system shall provide an API for the services provided by this application.
+
+7. Supportability
+
+    7.1. The system web interface shall be supported by Google Chrome Web Browser on computers.
