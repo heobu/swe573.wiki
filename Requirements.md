@@ -30,7 +30,7 @@
 
 ## Functional Requirements
 
-1. Register, Login, and Logout
+1. **Register, Login, and Logout**
 
     1.1. A guest user shall be able register to the system by choosing their user type (consumer or provider) along with an e-mail, a pseudo-name, and a valid password to become a member.
 
@@ -42,7 +42,7 @@
 
     1.5. A logged-in member shall be able to logout.
 
-2. Search
+2. **Search**
 
     2.1. A user shall be able to search ingredients and recipes.
 
@@ -54,15 +54,15 @@
 
     2.2. A user shall be able to search locations of providers based on a food item.
 
-3. Follow
+3. **Follow**
 
     3.1. A consumer shall be able to follow another consumer or a provider.
 
-4. Like and Dislike
+4. **Like and Dislike**
 
     4.1. A consumer shall be able to like or dislike food items, recipes or menus.
 
-5. User Profile
+5. **User Profile**
 
     5.1. All members shall have a profile page.
 
@@ -78,7 +78,7 @@
 
     5.3.2. A member shall be able to set the information in their profile to be public to all members or public to their followers. In that case, their information shall be visible to other members based on their choice.
 
-6. Posts
+6. **Posts**
 
     6.1. View Recipes and Menus
 
@@ -100,7 +100,7 @@
 
     6.5.2. A member shall be able to remove their comment.
 
-7. Tracking Nutritional Intake
+7. **Tracking Nutritional Intake**
 
     7.1. A consumer shall be able to view their daily nutritional intake as food items and their nutritional information based on a calendar date.
 
@@ -110,7 +110,7 @@
 
 ### System Requirements
 
-1. Posts
+1. **Posts**
 
     1.1. The system shall calculate the nutritional information of a recipe based on the type and ratio of the ingredients. This information shall be visible with the recipe.
 
@@ -122,27 +122,27 @@
 
     1.3.2. The system shall create links to the recipes and menus created by a user on their profile pages.
 
-2. Tracking Nutritional Intake
+2. **Tracking Nutritional Intake**
 
     2.1. The system shall calculate the nutritional intake of a user on a specific date by adding up the nutritional value of each food item entered for that date.
 
-3. Search
+3. **Search**
 
     3.1. The system shall add warnings for the search results if the user have any allergies or dietary restrictions.
 
-4. Recommendations
+4. **Recommendations**
 
     4.1. The system shall provide generic recipe recommendations to guests based on the popularity of the recipes in the system, such as the number of likes for the recipe.
 
     4.2. The system shall provide member-specific recipe recommendations to members based on their allergies, dietary restrictions, the members they follow, their likes and dislikes.
 
-5. Report
+5. **Report**
 
     5.1. The system shall provide a report to members. This report shall contain information about the number of likes and dislikes for their recipes and menus, alongside information about the number of followers they have.
 
 ## Non-functional Requirements
 
-1. Supportability
+1. **Supportability**
 
     1.1. The system shall be available as a web application.
 
