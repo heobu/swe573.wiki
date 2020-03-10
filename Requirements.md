@@ -1,5 +1,7 @@
 # Software Requirements Documentation
+
 ## Glossary
+
 **User:** A guest or a member.
 
 **Guest:** An unregistered user of the system.
@@ -142,6 +144,8 @@
 
     6.1. The system shall provide an API for the services provided by this application.
 
-7. Supportability
+## Non-functional Requirements
 
-    7.1. The system web interface shall be supported by Google Chrome Web Browser on computers.
+1. Supportability
+
+    1.1. The system web interface shall be supported by Google Chrome Web Browser on computers.
