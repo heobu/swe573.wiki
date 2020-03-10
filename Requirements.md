@@ -66,47 +66,55 @@
 
     5.1. All members shall have a profile page.
 
-    5.1.1. A provider profile shall contain information about their e-mail address, their recipes, and menus.
+    5.1.1. A provider profile shall contain information about their e-mail address.
 
-    5.1.1. A consumer profile shall contain information about their e-mail address, their recipes, menus, favourite foods, likes, dislikes, allergies and dietary restrictions.
+    5.1.1. A consumer profile shall contain information about their e-mail address, favourite foods, likes, dislikes, allergies and dietary restrictions.
 
     5.2. A member shall be able to edit the information in their profile.
 
     5.3. A profile shall have configurable privacy settings.
 
-    5.3.1. A profile shall be set to private as default. In that case, no information aside from recipes and menus shall be visible to other members.
+    5.3.1. A profile shall be set to private as default. In that case, no information shall be visible to other members.
 
     5.3.2. A member shall be able to set the information in their profile to be public to all members or public to their followers. In that case, their information shall be visible to other members based on their choice.
 
-6. **Posts**
+6. **Homepage**
 
-    6.1. View Recipes and Menus
+    6.1. A member shall have a homepage listing all their recipes and menus.
 
-    6.1.1. A user shall be able to view recipes, menus, and their nutritional information.
+7. **Posts**
 
-    6.2. Create Recipes and Menus
+    7.1. **View Recipes and Menus**
 
-    6.2.2. A member shall be able to create recipes by entering a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image.
+    7.1.1. A user shall be able to view recipes, menus, and their nutritional information.
 
-    6.2.3. A member shall be able to create menus grouping a number of food items.
+    7.2. **Create Recipes and Menus**
 
-    6.3. Tagging Recipes
+    7.2.2. A member shall be able to create recipes by entering a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image.
 
-    6.3.1. A member shall be able to tag their own recipe by entering a user-defined label and a unique ID for the related Wikidata item.
+    7.2.3. A member shall be able to create menus grouping a number of food items.
 
-    6.4. Comments
+    7.3. **Edit Recipes and Menus**
 
-    6.5.1. A member shall be able to make a comment under a recipe.
+    7.3.1. A member shall be able to edit the recipes and menus they had created.
 
-    6.5.2. A member shall be able to remove their comment.
+    7.3. **Tagging Recipes**
 
-7. **Tracking Nutritional Intake**
+    7.3.1. A member shall be able to tag their own recipe by entering a user-defined label and a unique ID for the related Wikidata item.
 
-    7.1. A consumer shall be able to view their daily nutritional intake as food items and their nutritional information based on a calendar date.
+    7.4. **Comments**
 
-    7.2. A consumer shall be able to track their daily nutritional intake by entering food items for a chosen date.
+    7.5.1. A member shall be able to make a comment under a recipe.
 
-    7.3. A consumer shall be able to edit their daily nutritional intake by changing the food items entered for a chosen date.
+    7.5.2. A member shall be able to remove their comment.
+
+8. **Tracking Nutritional Intake**
+
+    8.1. A consumer shall be able to view their daily nutritional intake as food items and their nutritional information based on a calendar date.
+
+    8.2. A consumer shall be able to track their daily nutritional intake by entering food items for a chosen date.
+
+    8.3. A consumer shall be able to edit their daily nutritional intake by changing the food items entered for a chosen date.
 
 ### System Requirements
 
@@ -120,7 +128,7 @@
 
     1.3.1. The system shall make all recipes and menus visible to users by search.
 
-    1.3.2. The system shall create links to the recipes and menus created by a user on their profile pages.
+    1.3.2. The system shall add the recipes and menus created by a user to their homepage.
 
 2. **Tracking Nutritional Intake**
 
@@ -140,7 +148,7 @@
 
     5.1. The system shall provide a report to members. This report shall contain information about the number of likes and dislikes for their recipes and menus, alongside information about the number of followers they have.
 
-## Non-functional Requirements
+## Non-Functional Requirements
 
 1. **Supportability**
 
