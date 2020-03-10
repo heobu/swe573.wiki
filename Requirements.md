@@ -12,6 +12,8 @@
 
 **Provider:** A currently logged in user who had registered to the system as a food provider.
 
+**Admin:** A privileged user who can 
+
 **Food item:** Raw food, packaged food, cooked meal, ready foods.
 
 **Ingredients:** All edible substances used in the making of a food item.
@@ -68,7 +70,7 @@
 
         5.1.1. A provider profile shall contain information about their e-mail address.
 
-        5.1.2. A consumer profile shall contain information about their e-mail address, favourite foods, likes, dislikes, allergies and dietary restrictions.
+        5.1.2. A consumer profile shall contain information about their e-mail address, birthday, favourite foods, likes, dislikes, allergies and dietary restrictions.
 
     5.2. A member shall be able to edit the information in their profile.
 
@@ -116,6 +118,12 @@
 
     8.3. A consumer shall be able to edit their daily nutritional intake by changing the food items entered for a chosen date.
 
+9. **Report**
+
+    9.1. A member shall be able to report recipes and comments.
+
+    9.2. An admin shall be able to remove remove reported recipes and comments.
+
 ### System Requirements
 
 1. **Posts**
@@ -146,9 +154,15 @@
 
     4.2. The system shall provide member-specific recipe recommendations to members based on their allergies, dietary restrictions, the members they follow, their likes and dislikes.
 
-5. **Report**
+5. **Statistics**
 
-    5.1. The system shall provide a report to members. This report shall contain information about the number of likes and dislikes for their recipes and menus, alongside information about the number of followers they have.
+    5.1. The system shall provide statistics to the members on the content they created. This report shall contain information about the number of likes and dislikes for their recipes and menus, alongside information about the number of followers they have.
+
+    5.2. The system shall provide statistics to the members on the system use with information such as the number of registered users in the system and the number of all users of the system.
+
+6. **Report**
+
+    6.1. The system shall inform the admin about the recipes and comments reported by the members.
 
 ## Non-Functional Requirements
 
@@ -159,3 +173,9 @@
         1.1.1 The system web interface shall be supported by Google Chrome Web Browser on computers.
 
     1.2. The system shall provide an API for the services provided by this application.
+
+2. **Accessibility**
+
+    2.1. The system web interface language shall be English.
+
+    2.2. The user content language in the system shall be English.
