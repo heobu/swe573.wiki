@@ -68,7 +68,7 @@
 
     5.1. All members shall have a profile page.
 
-        5.1.1. A provider profile shall contain information about their e-mail address.
+        5.1.1. A provider profile shall contain information about their e-mail address and location.
 
         5.1.2. A consumer profile shall contain information about their e-mail address, birthday, favourite foods, likes, dislikes, allergies and dietary restrictions.
 
@@ -92,7 +92,7 @@
 
     7.2. **Create Recipes and Menus**
 
-        7.2.1. A member shall be able to create recipes by entering a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image.
+        7.2.1. A member shall be able to create recipes by entering a description, a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image.
 
         7.2.2. A member shall be able to create menus grouping a number of food items.
 
@@ -174,7 +174,7 @@
 
     1.2. The system shall provide an API for the services provided by this application.
 
-2. **Accessibility**
+2. **Language Support**
 
     2.1. The system web interface language shall be English.
 
