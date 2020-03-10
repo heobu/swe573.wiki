@@ -12,7 +12,7 @@
 
 **Provider:** A currently logged in user who had registered to the system as a food provider.
 
-**Admin:** A privileged user who can 
+**Admin:** A privileged user who receives reports about recipes and comment, and can also remove the reported content.
 
 **Food item:** Raw food, packaged food, cooked meal, ready foods.
 
