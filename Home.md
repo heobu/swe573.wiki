@@ -14,4 +14,4 @@ Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/E
 
 * [Wikidata](https://github.com/heobu/swe573/wiki/Wikidata)
 
-### [Scenarios](https://github.com/heobu/swe573/wiki/Scenarios)
+### [Scenarios and Mockups](https://github.com/heobu/swe573/wiki/Scenarios)
