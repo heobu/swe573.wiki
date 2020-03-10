@@ -140,12 +140,12 @@
 
     5.1. The system shall provide a report to members. This report shall contain information about the number of likes and dislikes for their recipes and menus, alongside information about the number of followers they have.
 
-6. API Service
-
-    6.1. The system shall provide an API for the services provided by this application.
-
 ## Non-functional Requirements
 
 1. Supportability
 
-    1.1. The system web interface shall be supported by Google Chrome Web Browser on computers.
+    1.1. The system shall be available as a web application.
+
+    1.1.1 The system web interface shall be supported by Google Chrome Web Browser on computers.
+
+    1.2. The system shall provide an API for the services provided by this application.
