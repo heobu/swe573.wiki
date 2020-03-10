@@ -6,7 +6,9 @@ Take a look at how we use Git [here](https://github.com/heobu/swe573/wiki/Git-Us
 
 Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/Effort-Tracking).
 
-### [Requirements - ver. 1](https://github.com/heobu/swe573/wiki/Requirements)
+### Requirements
+
+* [Version 1](https://github.com/heobu/swe573/wiki/Requirements)
 
 ### Research Documentation
 
