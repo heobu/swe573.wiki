@@ -7,4 +7,4 @@
 | [Effort Tracking](https://github.com/heobu/swe573/issues/6)  | 30m  | 15m+  |
 | [Requirements Elicitation and Documentation](https://github.com/heobu/swe573/issues/7) | 6h | 6h+ |
 | [Create Scenarios](https://github.com/heobu/swe573/issues/8) | 4h | - |
-| [Create Mockups](https://github.com/heobu/swe573/issues/12 | 4h | 3h30m+ |
+| [Create Mockups](https://github.com/heobu/swe573/issues/12) | 4h | 3h30m+ |
