@@ -18,4 +18,4 @@ Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/E
 
 ### [Scenarios and Mockups](https://github.com/heobu/swe573/wiki/Scenarios)
 
-### [Use Case Diagram](https://imgur.com/SsUEJZ1)
+### [Use Case Diagram](https://hizliresim.com/g7mX55)
