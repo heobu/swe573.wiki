@@ -17,3 +17,5 @@ Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/E
 * [Wikidata](https://github.com/heobu/swe573/wiki/Wikidata)
 
 ### [Scenarios and Mockups](https://github.com/heobu/swe573/wiki/Scenarios)
+
+### [Use Case Diagram](https://imgur.com/a/6CKoKYC)
