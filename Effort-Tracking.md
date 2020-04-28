@@ -11,3 +11,4 @@
 | [Create Class Diagram](https://github.com/heobu/swe573/issues/10) | 3h | 2h+ |
 | [Create Use Case Diagram](https://github.com/heobu/swe573/issues/11) | 2h | 1h30m |
 | [Create Sequence Diagram](https://github.com/heobu/swe573/issues/9) | 4h | 1h+ |
+| [Create Project Plan](https://github.com/heobu/swe573/issues/13) | 4h | 2h+ |
