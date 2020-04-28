@@ -19,3 +19,5 @@ Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/E
 ### [Scenarios and Mockups](https://github.com/heobu/swe573/wiki/Scenarios)
 
 ### [Use Case Diagram](https://hizliresim.com/g7mX55)
+
+### [Project Plan](https://github.com/heobu/swe573/blob/8ec11941df1a2665c048017d17e4c490202e2129/doc/ProjectPlan/Project%20Plan.xlsx)
