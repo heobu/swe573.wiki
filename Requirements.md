@@ -60,9 +60,9 @@
 
     3.1. A consumer shall be able to follow another consumer or a provider.
 
-4. **Like and Dislike**
+4. **Like and Unlike**
 
-    4.1. A consumer shall be able to like or dislike food items, recipes or menus.
+    4.1. A consumer shall be able to like or unlike food items, recipes or menus.
 
 5. **User Profile**
 
@@ -70,7 +70,7 @@
 
         5.1.1. A provider profile shall contain information about their e-mail address and location.
 
-        5.1.2. A consumer profile shall contain information about their e-mail address, birthday, favourite foods, likes, dislikes, allergies and dietary restrictions.
+        5.1.2. A consumer profile shall contain information about their e-mail address, birthday, favourite foods, likes, allergies and dietary restrictions.
 
     5.2. A member shall be able to edit the information in their profile.
 
@@ -152,11 +152,11 @@
 
     4.1. The system shall provide generic recipe recommendations to guests based on the popularity of the recipes in the system, such as the number of likes for the recipe.
 
-    4.2. The system shall provide member-specific recipe recommendations to members based on their allergies, dietary restrictions, the members they follow, their likes and dislikes.
+    4.2. The system shall provide member-specific recipe recommendations to members based on their allergies, dietary restrictions, the members they follow and their likes.
 
 5. **Statistics**
 
-    5.1. The system shall provide statistics to the members on the content they created. This report shall contain information about the number of likes and dislikes for their recipes and menus, alongside information about the number of followers they have.
+    5.1. The system shall provide statistics to the members on the content they created. This report shall contain information about the number of likes for their recipes and menus, alongside information about the number of followers they have.
 
     5.2. The system shall provide statistics to the members on the system use with information such as the number of registered users in the system and the number of all users of the system.
 
