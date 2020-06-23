@@ -134,14 +134,6 @@
 
     1.2. The system shall calculate the nutritional information of a menu based on the nutritional information of each food item defined in the menu.
 
-    1.3. The system shall publish the recipes and menus created by members.
-
-        1.3.1. The system shall make all recipes and menus visible to users by search and recommendations.
-
-        1.3.2. The system shall add the recipes and menus created by a user to their homepage.
-
-        1.3.3. The system shall add the recipes and menus created by a user to their followers' homepages.
-
 2. **Tracking Nutritional Intake**
 
     2.1. The system shall calculate the nutritional intake of a user on a specific date by adding up the nutritional value of each food item entered for that date.
