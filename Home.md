@@ -1,6 +1,8 @@
-Welcome to the swe573 wiki!
+Welcome to the FEAT application wiki!
 
 ### Newcomers!
+
+User manual is [here](https://github.com/heobu/swe573/blob/dev/docs/UserManual/UserManual.pdf).
 
 Take a look at how we use Git [here](https://github.com/heobu/swe573/wiki/Git-Use-for-this-Project) in this project.
 
