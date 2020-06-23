@@ -56,6 +56,12 @@
 
     2.2. A user shall be able to search locations of providers based on a food item.
 
+    2.3. A user shall be able to search menus.
+
+        2.3.1. A user shall be able to search menus by title.
+
+        2.3.2. A user shall be able to search menus by description.
+
 3. **Follow**
 
     3.1. A consumer shall be able to follow another consumer or a provider.
