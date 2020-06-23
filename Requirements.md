@@ -80,41 +80,37 @@
 
         5.3.2. A member shall be able to set the information in their profile to be public to all members or public to their followers. In that case, their information shall be visible to other members based on their choice.
 
-6. **Homepage**
+6. **Posts**
 
-    6.1. A member shall have a homepage listing all their recipes and menus.
+    6.1. **Recipes**
 
-7. **Posts**
+        6.1.1. A member shall be able to view recipe details, comments on those recipes, and the nutritional information for any recipe.
 
-    7.1. **Recipes**
+        6.1.2. A member shall be able to create recipes by entering a description, a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image link.
 
-        7.1.1. A member shall be able to view recipe details, comments on those recipes, and the nutritional information for any recipe.
+        6.1.3. A member shall be able to tag their own recipe by entering a user-defined label and a unique ID for the related Wikidata item.
 
-        7.1.2. A member shall be able to create recipes by entering a description, a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image link.
+        6.1.4. A member shall be able to make a comment under a recipe.
 
-        7.1.3. A member shall be able to tag their own recipe by entering a user-defined label and a unique ID for the related Wikidata item.
+    6.2. **Menus**
 
-        7.1.4. A member shall be able to make a comment under a recipe.
+        6.2.1 A member shall be able to view menu details and the nutritional information for any menu.
 
-    7.2. **Menus**
+        6.2.2. A member shall be able to create menus grouping a number of food items.
 
-        7.2.1 A member shall be able to view menu details and the nutritional information for any menu.
+7. **Tracking Nutritional Intake**
 
-        7.2.2. A member shall be able to create menus grouping a number of food items.
+    7.1. A consumer shall be able to view their daily nutritional intake as food items and their nutritional information based on a calendar date.
 
-8. **Tracking Nutritional Intake**
+    7.2. A consumer shall be able to track their daily nutritional intake by entering food items for a chosen date.
 
-    8.1. A consumer shall be able to view their daily nutritional intake as food items and their nutritional information based on a calendar date.
+    7.3. A consumer shall be able to edit their daily nutritional intake by changing the food items entered for a chosen date.
 
-    8.2. A consumer shall be able to track their daily nutritional intake by entering food items for a chosen date.
+8. **Report**
 
-    8.3. A consumer shall be able to edit their daily nutritional intake by changing the food items entered for a chosen date.
+    8.1. A member shall be able to report recipes and comments.
 
-9. **Report**
-
-    9.1. A member shall be able to report recipes and comments.
-
-    9.2. An admin shall be able to remove remove reported recipes and comments.
+    8.2. An admin shall be able to remove remove reported recipes and comments.
 
 ### System Requirements
 
