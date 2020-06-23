@@ -86,31 +86,21 @@
 
 7. **Posts**
 
-    7.1. **View Recipes and Menus**
+    7.1. **Recipes**
 
-        7.1.1. A user shall be able to view recipe details, comments on those recipes, and the nutritional information for any recipe.
+        7.1.1. A member shall be able to view recipe details, comments on those recipes, and the nutritional information for any recipe.
 
-        7.1.2. A user shall be able to view menu details and the nutritional information for any menu.
+        7.1.2. A member shall be able to create recipes by entering a description, a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image link.
 
-    7.2. **Create Recipes and Menus**
+        7.1.3. A member shall be able to tag their own recipe by entering a user-defined label and a unique ID for the related Wikidata item.
 
-        7.2.1. A member shall be able to create recipes by entering a description, a list of ingredients along with their ratio, a list of directions to follow in order to prepare the recipe, a level of difficulty, preparation time, and optionally an image.
+        7.1.4. A member shall be able to make a comment under a recipe.
+
+    7.2. **Menus**
+
+        7.2.1 A member shall be able to view menu details and the nutritional information for any menu.
 
         7.2.2. A member shall be able to create menus grouping a number of food items.
-
-    7.3. **Edit Recipes and Menus**
-
-        7.3.1. A member shall be able to edit the recipes and menus they had created.
-
-    7.4. **Tagging Recipes**
-
-        7.4.1. A member shall be able to tag their own recipe by entering a user-defined label and a unique ID for the related Wikidata item.
-
-    7.5. **Comments**
-
-        7.5.1. A member shall be able to make a comment under a recipe.
-
-        7.5.2. A member shall be able to remove their comment.
 
 8. **Tracking Nutritional Intake**
 
