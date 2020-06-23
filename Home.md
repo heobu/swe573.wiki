@@ -8,6 +8,8 @@ Take a look at how we use Git [here](https://github.com/heobu/swe573/wiki/Git-Us
 
 Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/Effort-Tracking).
 
+### [How to Setup the Development Environment](https://github.com/heobu/swe573/wiki/Setup-Development-Environment)
+
 ### [Requirements](https://github.com/heobu/swe573/wiki/Requirements)
 
 ### Research Documentation
@@ -25,3 +27,5 @@ Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/E
 ### [Sequence Diagrams](https://github.com/heobu/swe573/tree/dev/docs/SequenceDiagrams)
 
 ### [Project Plan](https://github.com/heobu/swe573/raw/dev/docs/ProjectPlan/SWE573.pod)
+
+### [Populated Database](https://github.com/heobu/swe573/blob/dev/db.sqlite3)
