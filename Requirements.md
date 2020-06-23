@@ -88,7 +88,9 @@
 
     7.1. **View Recipes and Menus**
 
-        7.1.1. A user shall be able to view recipes, menus, and their nutritional information.
+        7.1.1. A user shall be able to view recipe details, comments on those recipes, and the nutritional information for any recipe.
+
+        7.1.2. A user shall be able to view menu details and the nutritional information for any menu.
 
     7.2. **Create Recipes and Menus**
 
