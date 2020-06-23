@@ -130,7 +130,7 @@
 
 1. **Posts**
 
-    1.1. The system shall calculate the nutritional information of a recipe based on the type and ratio of the ingredients. This information shall be visible with the recipe.
+    1.1. The system shall calculate the nutritional information of a recipe based on the type and ratio of the ingredients.
 
     1.2. The system shall calculate the nutritional information of a menu based on the nutritional information of each food item defined in the menu.
 
