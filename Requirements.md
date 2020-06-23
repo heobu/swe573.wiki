@@ -40,7 +40,7 @@
 
     1.3. A member shall be able to change their password using their e-mail address and old password.
 
-    1.4. A member shall be able to change their password via a link sent to their registered e-mail by the system in case they forget it.
+    1.4. A member shall be able to change their password via a link sent to their registered e-mail by the system.
 
     1.5. A logged-in member shall be able to logout.
 
