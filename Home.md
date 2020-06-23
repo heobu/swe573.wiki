@@ -8,6 +8,8 @@ Take a look at how we use Git [here](https://github.com/heobu/swe573/wiki/Git-Us
 
 Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/Effort-Tracking).
 
+Kanban board is [here](https://github.com/heobu/swe573/projects/1).
+
 ### [How to Setup the Development Environment](https://github.com/heobu/swe573/wiki/Setup-Development-Environment)
 
 ### [Requirements](https://github.com/heobu/swe573/wiki/Requirements)
