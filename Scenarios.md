@@ -16,22 +16,21 @@
 * The meal will be added to the user's daily mail plan.
 * The daily meal plan will be visible to the user under their profile page.
 
-## Scenario 2: HealthFood Adds a Meal to Today's Menu
-**Actor:** HealthFood is a restaurant within the same compound that Emine works at. They cook healthy food and would like to attract health-conscious patrons who care about their nutrient intake. To that end, they use this application and would like to update today's menu.
+## Scenario 2: HealthFood Creates a Menu
+**Actor:** HealthFood is a restaurant within the same compound that Emine works at. They cook healthy food and would like to attract health-conscious patrons who care about their nutrient intake. To that end, they use this application and would like to update their menu.
 
 **Pre-conditions:**
 * The user has already logged in to the system.
 * The meals are already created in the system.
 
 **Actions:**
-* The user clicks on the search box.
-* The user types a meal to the search box.
-* The user clicks on search.
-* The user chooses the relevant meal option from the list of search results and adds it to their daily menu by clicking on a button.
+* The user clicks on create a menu button.
+* The user chooses recipes to add to the menu.
+* The user clicks on submission to complete the menu.
 
 **Post-conditions:**
 * The meal will be added to the company's menu for the day.
-* The menu will be visible to all users under the company profile.
+* The menu will be visible to all users under the company homepage.
 
 ## Scenario 3: Emine Views the Menu at a Location
 **Actor:** Emine heard that a restaurant called HealthFood publishes their menu via the application. She wants to see their menu for the day and what kind of nutritional value their menu has. Depending on her findings, she may choose to have her lunch at this restaurant.
