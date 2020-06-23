@@ -20,4 +20,6 @@ Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/E
 
 ### [Use Case Diagram](https://hizliresim.com/g7mX55)
 
+### [Sequence Diagrams](https://github.com/heobu/swe573/tree/dev/docs/SequenceDiagrams)
+
 ### [Project Plan](https://github.com/heobu/swe573/raw/dev/docs/ProjectPlan/SWE573.pod)
