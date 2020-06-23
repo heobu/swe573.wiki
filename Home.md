@@ -6,9 +6,7 @@ Take a look at how we use Git [here](https://github.com/heobu/swe573/wiki/Git-Us
 
 Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/Effort-Tracking).
 
-### Requirements
-
-* [Version 1](https://github.com/heobu/swe573/wiki/Requirements)
+### [Requirements](https://github.com/heobu/swe573/wiki/Requirements)
 
 ### Research Documentation
 
@@ -17,6 +15,8 @@ Do not forget to track your effort [here](https://github.com/heobu/swe573/wiki/E
 * [Wikidata](https://github.com/heobu/swe573/wiki/Wikidata)
 
 ### [Scenarios and Mockups](https://github.com/heobu/swe573/wiki/Scenarios)
+
+### [Class Diagram](https://raw.githubusercontent.com/heobu/swe573/dev/docs/ClassDiagram/ClassDiagram.png)
 
 ### [Use Case Diagram](https://hizliresim.com/g7mX55)
 
